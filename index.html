@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="description" content="EL2 Square builds connected engineering solutions, industrial intelligence systems, IoT platforms, SCADA dashboards, and operational software from concept to deployment." />
+    <meta name="keywords" content="EL2 Square, industrial engineering Egypt, IoT solutions Egypt, SCADA systems, industrial automation, connected operations, engineering technology" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EL2 Square" />
+    <meta property="og:title" content="EL2 Square — Connected engineering solutions" />
+    <meta property="og:description" content="Connected products and industrial solutions for smarter, safer, and more efficient operations." />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="EL2 Square — Connected engineering solutions" />
+    <meta name="twitter:description" content="Industrial intelligence, IoT, SCADA, and connected engineering solutions from Cairo, Egypt." />
+    <title>EL2 Square | Connected Engineering & Industrial Intelligence</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EngineeringService",
+        "name": "EL2 Square",
+        "description": "Connected engineering solutions, IoT platforms, SCADA dashboards, and industrial intelligence systems.",
+        "email": "Info@el2labs.com",
+        "telephone": "+20 1091920102",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Cairo",
+          "addressCountry": "EG"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 30.051062,
+          "longitude": 31.3498183
+        },
+        "areaServed": "Egypt",
+        "knowsAbout": ["Industrial IoT", "SCADA", "Industrial Automation", "Connected Operations"]
+      }
+    </script>
+    <script>
+      (() => {
+        const saved = localStorage.getItem('elsquare-theme');
+        const system = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : system ? 'dark' : 'light';
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

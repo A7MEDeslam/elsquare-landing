@@ -1,0 +1,82 @@
+<svg width="1600" height="560" viewBox="0 0 1600 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="560" rx="32" fill="#F7F7F8"/>
+  <text x="800" y="58" text-anchor="middle" fill="#17181A" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">CUSTOM INDUSTRIAL ICONS</text>
+  <text x="800" y="89" text-anchor="middle" fill="#6F737B" font-family="Arial, sans-serif" font-size="16">A consistent technical language for the connected ecosystem</text>
+
+  <g transform="translate(48 128)">
+    <rect width="360" height="360" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="54" cy="52" r="20" fill="#4F5FFF"/>
+    <text x="54" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">01</text>
+    <g transform="translate(112 55)" stroke="#17181A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="34" y="34" width="90" height="90" rx="12"/>
+      <circle cx="79" cy="79" r="18"/>
+      <path d="M79 61V45M79 113v16M61 79H45M97 79h16M57 57 45 45M101 57l12-12M57 101l-12 12M101 101l12 12"/>
+      <path d="M10 79h20M128 79h20M79 10v20M79 128v20" stroke="#4F5FFF"/>
+      <circle cx="4" cy="79" r="4" fill="#29C8EF" stroke="none"/>
+      <circle cx="154" cy="79" r="4" fill="#29C8EF" stroke="none"/>
+    </g>
+    <text x="28" y="245" fill="#17181A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Industrial IoT</text>
+    <text x="28" y="278" fill="#6F737B" font-family="Arial, sans-serif" font-size="16">Gateway + sensors + live signals</text>
+    <path d="M28 318h304" stroke="#E5E7EB"/>
+    <circle cx="28" cy="342" r="5" fill="#29C8EF"/>
+    <text x="44" y="348" fill="#6F737B" font-family="Arial, sans-serif" font-size="14">CONNECT</text>
+  </g>
+
+  <g transform="translate(432 128)">
+    <rect width="360" height="360" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="54" cy="52" r="20" fill="#4F5FFF"/>
+    <text x="54" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">02</text>
+    <g transform="translate(106 53)" stroke="#17181A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M25 126V63h48v63M73 126V39h48v87M121 126V75h42v51"/>
+      <path d="M16 126h155M47 63V39h26M95 39V20h26M121 75h28" stroke="#4F5FFF"/>
+      <circle cx="49" cy="89" r="7" fill="#29C8EF" stroke="none"/>
+      <circle cx="97" cy="65" r="7" fill="#29C8EF" stroke="none"/>
+      <circle cx="142" cy="100" r="7" fill="#29C8EF" stroke="none"/>
+      <path d="M49 89 97 65l45 35" stroke="#4F5FFF"/>
+      <path d="M38 144h104"/>
+    </g>
+    <text x="28" y="245" fill="#17181A" font-family="Arial, sans-serif" font-size="24" font-weight="700">SCADA Control</text>
+    <text x="28" y="278" fill="#6F737B" font-family="Arial, sans-serif" font-size="16">Process view + control room</text>
+    <path d="M28 318h304" stroke="#E5E7EB"/>
+    <circle cx="28" cy="342" r="5" fill="#29C8EF"/>
+    <text x="44" y="348" fill="#6F737B" font-family="Arial, sans-serif" font-size="14">MONITOR</text>
+  </g>
+
+  <g transform="translate(816 128)">
+    <rect width="360" height="360" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="54" cy="52" r="20" fill="#4F5FFF"/>
+    <text x="54" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">03</text>
+    <g transform="translate(107 48)" stroke="#17181A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="14" y="25" width="150" height="102" rx="12"/>
+      <path d="M36 103 62 82l23 10 31-42 24 21 25-29" stroke="#4F5FFF"/>
+      <circle cx="62" cy="82" r="6" fill="#29C8EF" stroke="none"/>
+      <circle cx="116" cy="50" r="6" fill="#29C8EF" stroke="none"/>
+      <path d="M66 150h46M89 127v23"/>
+      <path d="M157 10v19M147 20h20" stroke="#E3A44F"/>
+      <path d="M157 5v3" stroke="#E3A44F"/>
+    </g>
+    <text x="28" y="245" fill="#17181A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Predictive Insights</text>
+    <text x="28" y="278" fill="#6F737B" font-family="Arial, sans-serif" font-size="16">Trends + anomalies + foresight</text>
+    <path d="M28 318h304" stroke="#E5E7EB"/>
+    <circle cx="28" cy="342" r="5" fill="#29C8EF"/>
+    <text x="44" y="348" fill="#6F737B" font-family="Arial, sans-serif" font-size="14">ANALYZE</text>
+  </g>
+
+  <g transform="translate(1200 128)">
+    <rect width="360" height="360" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
+    <circle cx="54" cy="52" r="20" fill="#4F5FFF"/>
+    <text x="54" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">04</text>
+    <g transform="translate(103 47)" stroke="#17181A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M46 103h78c19 0 34-14 34-31 0-16-13-29-29-31C125 22 110 9 91 9 70 9 53 24 50 44 32 44 18 57 18 73c0 17 12 30 28 30Z"/>
+      <path d="M61 130h84M81 147h44" stroke="#4F5FFF"/>
+      <rect x="64" y="59" width="44" height="26" rx="4" fill="#F7F7F8"/>
+      <path d="M72 77h8l5-9 6 12 6-7 7 2" stroke="#29C8EF"/>
+      <circle cx="139" cy="72" r="4" fill="#29C8EF" stroke="none"/>
+    </g>
+    <text x="28" y="245" fill="#17181A" font-family="Arial, sans-serif" font-size="24" font-weight="700">Software Platforms</text>
+    <text x="28" y="278" fill="#6F737B" font-family="Arial, sans-serif" font-size="16">Cloud + dashboard + workflows</text>
+    <path d="M28 318h304" stroke="#E5E7EB"/>
+    <circle cx="28" cy="342" r="5" fill="#29C8EF"/>
+    <text x="44" y="348" fill="#6F737B" font-family="Arial, sans-serif" font-size="14">ACT</text>
+  </g>
+</svg>
