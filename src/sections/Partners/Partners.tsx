@@ -53,6 +53,17 @@ const partners = [
 ];
 
 export function Partners() {
+  const renderPartners = (hidden = false) => partners.map((partner) => (
+    <article
+      className="partner-logo-card"
+      key={`${hidden ? 'duplicate-' : ''}${partner.name}`}
+      style={{ '--partner-color': partner.color } as CSSProperties}
+      aria-hidden={hidden}
+    >
+      <img src={partner.asset} alt={hidden ? '' : partner.name} loading="lazy" />
+    </article>
+  ));
+
   return (
     <section className="partners-section" id="partners" aria-labelledby="partners-title">
       <div className="partners-section__inner">
@@ -61,16 +72,11 @@ export function Partners() {
           <p>Trusted by teams building what comes next.</p>
         </div>
 
-        <div className="partners-grid" aria-label="EL2 Labs partners">
-          {partners.map((partner) => (
-            <article
-              className="partner-logo-card"
-              key={partner.name}
-              style={{ '--partner-color': partner.color } as CSSProperties}
-            >
-              <img src={partner.asset} alt={partner.name} loading="lazy" />
-            </article>
-          ))}
+        <div className="partners-marquee" aria-label="EL2 Labs partners">
+          <div className="partners-track">
+            {renderPartners()}
+            {renderPartners(true)}
+          </div>
         </div>
       </div>
     </section>

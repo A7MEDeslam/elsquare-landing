@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import eipicoLogo from '../../assets/eipico-logo.png';
 import eipicoFactory from '../../assets/eipico-factory.png';
 import eipicoDashboard from '../../assets/eipico-dashboard-preview.png';
@@ -39,7 +39,13 @@ const projects: Project[] = [
 
 export function CaseStudies() {
   const [activeProjectId, setActiveProjectId] = useState('eipico');
+  const touchStartX = useRef<number | null>(null);
   const activeProject = projects.find((project) => project.id === activeProjectId) ?? projects[0];
+
+  const moveProject = (direction: 1 | -1) => {
+    const currentIndex = projects.findIndex((project) => project.id === activeProjectId);
+    setActiveProjectId(projects[(currentIndex + direction + projects.length) % projects.length].id);
+  };
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -66,7 +72,17 @@ export function CaseStudies() {
           {projects.map((project) => <button key={project.id} className={`case-study-dot${project.id === activeProject.id ? ' is-active' : ''}`} type="button" aria-label={`Show ${project.name} project`} aria-current={project.id === activeProject.id ? 'true' : undefined} onClick={() => setActiveProjectId(project.id)} />)}
         </div>
 
-        <article className="case-study-feature">
+        <article
+          className="case-study-feature"
+          aria-roledescription="carousel"
+          onTouchStart={(event) => { touchStartX.current = event.changedTouches[0]?.clientX ?? null; }}
+          onTouchEnd={(event) => {
+            if (touchStartX.current === null) return;
+            const distance = (event.changedTouches[0]?.clientX ?? touchStartX.current) - touchStartX.current;
+            if (Math.abs(distance) > 48) moveProject(distance < 0 ? 1 : -1);
+            touchStartX.current = null;
+          }}
+        >
           <div className="case-study-feature__visual">
             {activeProject.visual === 'factory' ? <div className="case-study-gallery"><figure className="case-study-gallery__factory"><img src={eipicoFactory} alt="Pharmaceutical manufacturing line" /><figcaption>Manufacturing environment · illustrative image</figcaption></figure><figure className="case-study-gallery__dashboard"><img src={eipicoDashboard} alt="Illustrative industrial operations dashboard preview" /><figcaption>Dashboard preview · sample data</figcaption></figure></div> : <div className="case-study-gallery"><figure className="case-study-gallery__factory case-study-gallery__factory--facility"><img src={taqaFacility} alt="Illustrative industrial gas processing facility" /><figcaption>Gas processing facility · illustrative image</figcaption></figure><figure className="case-study-gallery__dashboard case-study-gallery__dashboard--taqa"><img src={taqaDashboard} alt="Illustrative TAQA gas volume dashboard preview" /><figcaption>Dashboard reference · sample data</figcaption></figure></div>}
           </div>

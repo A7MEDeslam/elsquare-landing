@@ -1,67 +1,59 @@
-import eipicoFactory from '../../assets/eipico-factory.png';
-import taqaFacility from '../../assets/taqa-facility.png';
-import serviceSoftware from '../../assets/service-software.png';
+import { useEffect, useState } from 'react';
+import type { NewsStory } from './newsData';
+import { stories } from './newsData';
+import { PartnerLockup } from './PartnerLockup';
 
-const stories = [
-  {
-    category: 'CONTRACT ANNOUNCEMENT',
-    date: '05 JUN 2026',
-    dateTime: '2026-06-05',
-    title: 'EIPICO production visibility program',
-    description: 'A connected operations initiative bringing IoT sensing, real-time dashboards, and clearer production visibility to the factory floor.',
-    image: eipicoFactory,
-    alt: 'Industrial pharmaceutical manufacturing facility',
-  },
-  {
-    category: 'NEW ENGAGEMENT',
-    date: '22 MAY 2026',
-    dateTime: '2026-05-22',
-    title: 'TAQA connected monitoring initiative',
-    description: 'Connecting operational data and monitoring workflows to help energy teams see performance earlier and act with confidence.',
-    image: taqaFacility,
-    alt: 'Industrial energy facility',
-  },
-  {
-    category: 'COMPANY UPDATE',
-    date: '14 MAY 2026',
-    dateTime: '2026-05-14',
-    title: 'Growing our connected technology ecosystem',
-    description: 'EL2 Labs continues to expand the platforms, integrations, and engineering capabilities behind connected industrial operations.',
-    image: serviceSoftware,
-    alt: 'Connected software platform illustration',
-  },
-];
+type PhotoCarouselProps = { story: NewsStory; onOpen: () => void };
 
-export function LatestNews() {
+function PhotoCarousel({ story, onOpen }: PhotoCarouselProps) {
+  const images = story.images ?? [story.image];
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    if (images.length < 2) return undefined;
+    const timer = window.setInterval(() => setActiveIndex((current) => (current + 1) % images.length), 3600);
+    return () => window.clearInterval(timer);
+  }, [images.length]);
+
+  return (
+    <button className="news-card__media" type="button" onClick={onOpen} aria-label={`Open details for ${story.title}`}>
+      {images.map((image, index) => <img className={`news-card__image${index === activeIndex ? ' is-active' : ''}`} key={image} src={image} alt={story.alt} loading="lazy" />)}
+      {story.id === 'eipico-pharma-4-0' && <span className="news-card__partner-overlay"><PartnerLockup compact /></span>}
+      <span className="news-card__index">01</span>
+      {images.length > 1 && <span className="news-card__count">{activeIndex + 1} / {images.length}</span>}
+      {images.length > 1 && <span className="news-card__controls" aria-hidden="true"><span className="news-card__dots">{images.map((image, index) => <i className={index === activeIndex ? 'is-active' : ''} key={image} />)}</span></span>}
+    </button>
+  );
+}
+
+type LatestNewsProps = { onOpenStory: (story: NewsStory) => void };
+
+export function LatestNews({ onOpenStory }: LatestNewsProps) {
   return (
     <section className="latest-news" id="news" aria-labelledby="latest-news-title">
       <div className="latest-news__inner">
         <div className="latest-news__heading">
           <div>
             <span className="section-label">LATEST NEWS</span>
-            <h2 id="latest-news-title">Signals from the systems we build.</h2>
+            <h2 id="latest-news-title">Company updates, contracts, and progress.</h2>
           </div>
-          <p>Ideas, field notes, and updates from the connected technology ecosystem at EL2 Labs.</p>
+          <p>News from the partnerships, protocols, and connected systems we are building with our partners.</p>
         </div>
 
         <div className="latest-news__grid">
-          {stories.map((story, index) => (
-            <article className="news-card" key={story.title}>
-              <div className="news-card__media">
-                <img src={story.image} alt={story.alt} loading="lazy" />
-                <span className="news-card__index">0{index + 1}</span>
-              </div>
+          {stories.slice(0, 3).map((story, index) => (
+            <article className="news-card" key={story.id}>
+              <PhotoCarousel story={story} onOpen={() => onOpenStory(story)} />
               <div className="news-card__body">
-                <div className="news-card__meta"><span>{story.category}</span><time dateTime={story.dateTime}>{story.date}</time></div>
+                <div className="news-card__meta"><span>{story.category}</span><time>{story.date}</time></div>
                 <h3>{story.title}</h3>
                 <p>{story.description}</p>
-                <a className="news-card__link" href="#contact">Read story <span aria-hidden="true">↗</span></a>
+                <button className="news-card__link" type="button" onClick={() => onOpenStory(story)}>View details <span aria-hidden="true">↗</span></button>
               </div>
+              <span className="news-card__number">0{index + 1}</span>
             </article>
           ))}
         </div>
-
-        <a className="latest-news__view-all" href="#contact">Explore all updates <span aria-hidden="true">↗</span></a>
       </div>
     </section>
   );
