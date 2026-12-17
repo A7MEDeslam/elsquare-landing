@@ -641,9 +641,9 @@ main { min-height: 100svh; background: var(--color-bg); color: var(--color-ink);
   .hero__eyebrow { justify-content: center; margin-bottom: 1.45rem; white-space: normal; text-align: center; line-height: 1.45; }
   .hero h1 { max-width: 22rem; margin-inline: auto; font-size: clamp(2.45rem, 12vw, 3.8rem); letter-spacing: -.045em; line-height: 1.02; text-align: center; }
   .hero__intro { max-width: 22rem; margin: 1.75rem auto 0; text-align: center; line-height: 1.85; }
-  .hero__actions { width: min(100%, 22rem); flex-direction: column; gap: .7rem; margin: 2.25rem auto 0; }
+  .hero__actions { display: none; }
   .hero__actions .button { min-height: 2.75rem; justify-content: center; width: 100%; }
-  .hero-scene { width: calc(100% + 1.5rem); min-height: 0; margin: 0 -.75rem; }
+  .hero-scene { order: -1; width: calc(100% + 1.5rem); min-height: 0; margin: 0 -.75rem; }
   .about-model-scene__hint { bottom: 1rem; font-size: .62rem; }
   .about-model-tools { right: 1rem; bottom: 3.7rem; }
   .about-model-tools__toggle { min-height: 2.45rem; font-size: .68rem; }
