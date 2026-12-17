@@ -79,7 +79,7 @@ export function Services() {
               >
                 <div className="service-step__visual">
                   <div className="service-step__media">
-                    <img src={service.image} alt="" />
+                    <img src={service.image} alt="" loading="lazy" decoding="async" />
                     <span className="service-step__signal" aria-hidden="true" />
                     <span className="service-step__pulse" aria-hidden="true" />
                   </div>

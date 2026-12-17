@@ -38,6 +38,7 @@ export function Connect() {
             <a href="mailto:Info@el2labs.com"><span className="connect-contact-pills__icon"><ContactIcon type="mail" /></span> Info@el2labs.com</a>
             <a href="https://www.google.com/maps/place/L%27avvento+Egypt/@30.0511236,31.3495831,116m/data=!3m1!1e3!4m6!3m5!1s0x145840c6e13aaaab:0xedd6c1498c9bb0a5!8m2!3d30.051062!4d31.3498183!16s%2Fg%2F11j4svw0ng" target="_blank" rel="noreferrer"><span className="connect-contact-pills__icon"><ContactIcon type="map" /></span> Cairo, Egypt</a>
             <a href="tel:+201091920102"><span className="connect-contact-pills__icon"><ContactIcon type="phone" /></span> +20 1091920102</a>
+            <a href="https://www.linkedin.com/company/elsquare-esquares-geniesys/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="Follow EL2 Square on LinkedIn (opens in a new tab)"><span className="connect-contact-pills__icon" aria-hidden="true">in</span> Follow us on LinkedIn ↗</a>
           </div>
         </div>
 

@@ -26,6 +26,7 @@ export function Footer() {
         <p>Connected engineering solutions for smarter, safer, and more efficient operations.</p>
         <div className="tech-footer__links">
           <a href="#top">Home</a><a href="#services">Services</a><a href="#case-studies">Projects</a><a href="#about">About</a>
+          <a href="https://www.linkedin.com/company/elsquare-esquares-geniesys/posts/?feedView=all" target="_blank" rel="noopener noreferrer" aria-label="EL2 Square on LinkedIn (opens in a new tab)">LinkedIn ↗</a>
         </div>
         <div className="tech-footer__contact">
           <a href="mailto:Info@el2labs.com">Info@el2labs.com</a>

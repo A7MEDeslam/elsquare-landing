@@ -62,7 +62,7 @@ export function FounderStory() {
           <div className="founder-story__visual-label">ENGINEERING / 01</div>
           <div className="founder-story__signal-status"><span className="founder-story__signal-dot" /><span>VIDEO MESSAGE</span><small>READY TO PLAY</small></div>
           <VoiceWave />
-          <div className="founder-story__portrait"><img src={founderPortrait} alt="Prof. Khaled Y. Youssef" /><span className="founder-story__portrait-pulse" /></div>
+          <div className="founder-story__portrait"><img src={founderPortrait} alt="Prof. Khaled Y. Youssef" loading="lazy" decoding="async" /><span className="founder-story__portrait-pulse" /></div>
           <div className="founder-story__identity"><strong>Prof. Khaled Y. Youssef</strong><span>Professor · Head of Space Communications Department<br />Beni-Suef University</span></div>
         </div>
       </div>
